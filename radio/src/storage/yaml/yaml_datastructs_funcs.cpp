@@ -2422,6 +2422,7 @@ static const struct YamlIdStr enum_FLYSKY_Subtypes[] = {
 static const struct YamlIdStr enum_PPM_Subtypes[] = {
   { 0, "NOTLM" },
   { 1, "MLINK" },
+  { 2, "SPort" },
   { 0, NULL  }
 };
 
