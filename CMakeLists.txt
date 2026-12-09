@@ -23,7 +23,7 @@ else()
   if(DEFINED ENV{EDGETX_VERSION_SUFFIX})
     set(VERSION_SUFFIX "-$ENV{EDGETX_VERSION_SUFFIX}")
   else()
-    set(VERSION_SUFFIX "-selfbuild") # Default suffix for when not in automated build environments
+    set(VERSION_SUFFIX "-aurelia-0.0.1") # Aurelia custom build version
   endif()
 endif()
 
